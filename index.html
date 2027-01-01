@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>fndnth.top</title>
+    <style>
+        /* Сброс отступов и настройка фона */
+        body {
+            background-color: #1a1b26; /* Тёмный фон в стиле Tokyo Night */
+            color: #a9b1d6; /* Мягкий светлый текст */
+            font-family: 'Courier New', Courier, monospace; /* Шрифт как в терминале */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            overflow: hidden;
+        }
+
+        /* Контейнер по центру */
+        .terminal-box {
+            text-align: center;
+            border: 1px solid #7aa2f7; /* Неоновая синяя рамка */
+            padding: 40px 60px;
+            border-radius: 8px;
+            background: rgba(26, 27, 38, 0.9);
+            box-shadow: 0 0 20px rgba(122, 162, 247, 0.15); /* Лёгкое свечение */
+        }
+
+        /* Заголовок */
+        h1 {
+            color: #7aa2f7;
+            font-size: 2.5rem;
+            margin: 0 0 15px 0;
+            letter-spacing: 3px;
+            text-transform: lowercase;
+        }
+
+        /* Текст */
+        p {
+            font-size: 1.1rem;
+            margin: 0;
+            opacity: 0.8;
+        }
+
+        /* Мигающий курсор */
+        .cursor {
+            display: inline-block;
+            width: 10px;
+            height: 1.2rem;
+            background-color: #7aa2f7;
+            margin-left: 5px;
+            animation: blink 1s step-end infinite;
+            vertical-align: middle;
+        }
+
+        @keyframes blink {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0; }
+        }
+    </style>
+</head>
+<body>
+    <div class="terminal-box">
+        <h1>fndnth.top</h1>
+        <p>System initialized. Site under construction.<span class="cursor"></span></p>
+    </div>
+</body>
+</html>
